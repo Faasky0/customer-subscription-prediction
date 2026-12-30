@@ -1,0 +1,110 @@
+{
+  "model_name": "KNN",
+  "test_auc": 0.48324465136902783,
+  "ci_low": 0.43403718273798364,
+  "ci_high": 0.5321608249631988,
+  "conclusion": "Model tidak terbukti lebih baik daripada tebakan acak.",
+  "usable": false,
+  "columns": [
+    "age",
+    "gender",
+    "location",
+    "frequency",
+    "previous_purchases",
+    "n_transactions",
+    "avg_amount",
+    "avg_quantity",
+    "avg_discount",
+    "online_rate",
+    "fav_category",
+    "fav_payment"
+  ],
+  "sklearn_version": "1.6.1",
+  "categories": {
+    "gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "location": [
+      "Ahmedabad",
+      "Bangalore",
+      "Bhubaneswar",
+      "Chandigarh",
+      "Chennai",
+      "Delhi",
+      "Gurgaon",
+      "Hyderabad",
+      "Indore",
+      "Jaipur",
+      "Kochi",
+      "Kolkata",
+      "Lucknow",
+      "Mumbai",
+      "Nagpur",
+      "Noida",
+      "Patna",
+      "Pune",
+      "Surat",
+      "Visakhapatnam"
+    ],
+    "frequency": [
+      "Fortnightly",
+      "Monthly",
+      "Quarterly",
+      "Rarely",
+      "Weekly"
+    ],
+    "fav_category": [
+      "Accessories",
+      "Clothing",
+      "Footwear"
+    ],
+    "fav_payment": [
+      "Cash",
+      "Cash on Delivery",
+      "Credit Card",
+      "Debit Card",
+      "Net Banking",
+      "UPI",
+      "Wallet"
+    ]
+  },
+  "numeric": {
+    "age": [
+      18.0,
+      41.0,
+      64.0
+    ],
+    "previous_purchases": [
+      0.0,
+      12.0,
+      85.0
+    ],
+    "n_transactions": [
+      1.0,
+      3.0,
+      10.0
+    ],
+    "avg_amount": [
+      179.0,
+      4807.5,
+      84166.0
+    ],
+    "avg_quantity": [
+      1.0,
+      1.3333333333333333,
+      4.0
+    ],
+    "avg_discount": [
+      0.0,
+      8.0,
+      56.0
+    ],
+    "online_rate": [
+      0.0,
+      0.8,
+      1.0
+    ]
+  }
+}
