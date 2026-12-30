@@ -18,6 +18,21 @@ st.markdown("""
 [data-baseweb="popover"] li, [data-baseweb="popover"] li div {
     font-family: 'Poppins', sans-serif !important;
 }
+
+.stApp {
+    background-color: #FFFFFF !important;
+}
+
+.stApp [data-testid="stBaseButton-primary"] {
+    background-color: #1F4E79 !important;
+    border-color: #1F4E79 !important;
+    color: #FFFFFF !important;
+}
+
+.stApp [data-testid="stBaseButton-primary"]:hover {
+    background-color: #163A5C !important;
+    border-color: #163A5C !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
