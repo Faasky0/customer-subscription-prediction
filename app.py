@@ -7,6 +7,19 @@ import sklearn
 import streamlit as st
 
 BASE = Path(__file__).resolve().parent
+
+TEMA = """[theme]
+base = "light"
+primaryColor = "#1F4E79"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F4F7"
+textColor = "#1F2933"
+"""
+berkas = Path.cwd() / ".streamlit" / "config.toml"
+tema_baru = not berkas.exists() or berkas.read_text(encoding="utf-8") != TEMA
+if tema_baru:
+    berkas.parent.mkdir(exist_ok=True)
+    berkas.write_text(TEMA, encoding="utf-8")
 st.set_page_config(page_title="Prediksi Status Langganan", layout="centered")
 
 st.markdown("""
@@ -18,23 +31,11 @@ st.markdown("""
 [data-baseweb="popover"] li, [data-baseweb="popover"] li div {
     font-family: 'Poppins', sans-serif !important;
 }
-
-.stApp {
-    background-color: #FFFFFF !important;
-}
-
-.stApp [data-testid="stBaseButton-primary"] {
-    background-color: #1F4E79 !important;
-    border-color: #1F4E79 !important;
-    color: #FFFFFF !important;
-}
-
-.stApp [data-testid="stBaseButton-primary"]:hover {
-    background-color: #163A5C !important;
-    border-color: #163A5C !important;
-}
 </style>
 """, unsafe_allow_html=True)
+
+if tema_baru:
+    st.info("Tema baru disimpan. Matikan Streamlit (Ctrl+C), lalu jalankan lagi.")
 
 # Urutan isian mengikuti cara orang mengenali pelanggan: profil dulu, lalu riwayat belanja.
 PROFIL = {
